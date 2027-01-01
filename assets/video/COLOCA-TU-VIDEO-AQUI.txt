@@ -1,0 +1,7 @@
+Coloca aquí tu video de portada con el nombre  portada.mp4  (opcional).
+
+Recomendaciones:
+- Formato MP4 (códec H.264), vertical 1080 x 1920, idealmente de 6 a 12 segundos y menos de 10 MB.
+- Después escribe la ruta en js/config.js → portada.video: "assets/video/portada.mp4"
+- Si portada.video está vacío, la portada usa la foto (portada.foto).
+- Se reproduce en silencio y en bucle; la música de fondo es independiente.

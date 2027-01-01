@@ -1,0 +1,7 @@
+# Copias originales en alta resolución y fotos no usadas (se quedan solo en local)
+assets/img/_originales/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

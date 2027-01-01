@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 400" width="340" height="400" fill="none">
+  <defs>
+    <linearGradient id="gTraje" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DFCCAE"/>
+      <stop offset="1" stop-color="#C5AB85"/>
+    </linearGradient>
+    <linearGradient id="gPantalon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFA47F"/>
+      <stop offset="1" stop-color="#A98E6B"/>
+    </linearGradient>
+    <linearGradient id="gVestido" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B7C5AC"/>
+      <stop offset="0.55" stop-color="#9EB093"/>
+      <stop offset="1" stop-color="#839877"/>
+    </linearGradient>
+    <linearGradient id="gPiel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4DAC2"/>
+      <stop offset="1" stop-color="#EAC9AC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sombra en el suelo -->
+  <ellipse cx="176" cy="372" rx="146" ry="9" fill="#D9CDBB" opacity=".55"/>
+
+  <!-- ══════════════ ÉL (izquierda) ══════════════ -->
+  <!-- pantalón -->
+  <path d="M 92,226 L 111,226 L 108,364 L 87,364 Z" fill="url(#gPantalon)"/>
+  <path d="M 115,226 L 136,226 L 139,364 L 117,364 Z" fill="url(#gPantalon)"/>
+  <path d="M 111,232 L 108,362" stroke="#8E7556" stroke-width=".8" opacity=".35"/>
+  <path d="M 117,234 L 118,362" stroke="#8E7556" stroke-width=".8" opacity=".35"/>
+  <!-- zapatos -->
+  <path d="M 86,362 L 109,362 L 110,370 C 100,372 86,372 80,370 C 78,366 81,363 86,362 Z" fill="#5C4737"/>
+  <path d="M 117,362 L 140,362 C 145,363 148,366 146,370 C 140,372 126,372 116,370 Z" fill="#5C4737"/>
+  <!-- camisa -->
+  <path d="M 99,117 L 126,117 L 112,174 Z" fill="#FCF8F0"/>
+  <!-- cuello de la camisa -->
+  <path d="M 101,114 L 111,122 L 103,132 L 97,119 Z" fill="#F4EDE0"/>
+  <path d="M 123,114 L 113,122 L 121,132 L 127,119 Z" fill="#F4EDE0"/>
+  <!-- saco -->
+  <path d="M 112,116 C 96,116 85,122 80,132 C 76,160 78,210 82,250 L 142,250 C 146,210 148,160 144,132 C 139,122 128,116 112,116 Z" fill="url(#gTraje)"/>
+  <!-- solapas -->
+  <path d="M 100,117 L 90,136 L 99,141 L 112,177 L 106,125 Z" fill="#E6D5BA"/>
+  <path d="M 124,117 L 134,136 L 125,141 L 112,177 L 118,125 Z" fill="#E6D5BA"/>
+  <path d="M 99,141 L 112,177 L 125,141" stroke="#B69C79" stroke-width=".9" opacity=".55" fill="none"/>
+  <!-- moño -->
+  <path d="M 109,124 L 97,118 L 97,132 Z" fill="#7F9179"/>
+  <path d="M 115,124 L 127,118 L 127,132 Z" fill="#7F9179"/>
+  <rect x="107.5" y="120.5" width="9" height="7.5" rx="2" fill="#6E8268"/>
+  <!-- botones -->
+  <circle cx="112" cy="192" r="2.1" fill="#8F7757"/>
+  <circle cx="112" cy="212" r="2.1" fill="#8F7757"/>
+  <!-- bolsillos -->
+  <path d="M 90,228 L 102,232 M 134,228 L 122,232" stroke="#9A8262" stroke-width="1.4" stroke-linecap="round" opacity=".6"/>
+  <!-- mangas -->
+  <path d="M 82,128 C 74,150 71,190 73,232 L 86,232 C 86,196 88,158 93,138 Z" fill="url(#gTraje)"/>
+  <path d="M 142,128 C 150,150 153,190 151,232 L 138,232 C 138,196 136,158 131,138 Z" fill="url(#gTraje)"/>
+  <path d="M 76,226 L 85,226 M 150,226 L 140,226" stroke="#B79E7C" stroke-width="1" opacity=".7"/>
+  <!-- manos -->
+  <ellipse cx="79.5" cy="240" rx="6.6" ry="8.4" fill="url(#gPiel)"/>
+  <ellipse cx="144.5" cy="240" rx="6.6" ry="8.4" fill="url(#gPiel)"/>
+  <!-- cuello y cabeza -->
+  <rect x="105" y="100" width="14" height="18" rx="3" fill="#E7C6A8"/>
+  <ellipse cx="112" cy="84" rx="20" ry="24" fill="url(#gPiel)"/>
+  <ellipse cx="92" cy="86" rx="3.4" ry="5" fill="#EBCBAF"/>
+  <ellipse cx="132" cy="86" rx="3.4" ry="5" fill="#EBCBAF"/>
+  <path d="M 91,84 C 88,64 99,54 112,54 C 126,54 135,64 133,84 C 131,74 125,67 112,67 C 100,67 94,74 91,84 Z" fill="#5A4436"/>
+  <path d="M 100,62 C 106,57 118,56 126,61" stroke="#6E5747" stroke-width="1.2" opacity=".5" fill="none"/>
+
+  <!-- ══════════════ ELLA (derecha) ══════════════ -->
+  <!-- cabello (detrás) -->
+  <circle cx="243" cy="66" r="10" fill="#4B372C"/>
+  <path d="M 210,86 C 206,66 217,55 230,55 C 243,55 250,67 247,88 C 245,76 238,67 227,67 C 218,67 213,74 210,86 Z" fill="#4B372C"/>
+  <!-- piel: cuello, hombros y brazos -->
+  <path d="M 222,100 L 236,100 L 238,116 L 220,116 Z" fill="#EAC9AC"/>
+  <path d="M 203,132 C 199,122 210,116 228,116 C 246,116 253,122 251,132 C 247,138 242,140 240,142 L 216,142 C 214,140 207,138 203,132 Z" fill="url(#gPiel)"/>
+  <path d="M 204,132 C 196,150 191,180 193,208 L 202,208 C 202,182 206,154 212,138 Z" fill="url(#gPiel)"/>
+  <path d="M 252,132 C 260,150 265,180 263,208 L 254,208 C 254,182 250,154 244,138 Z" fill="url(#gPiel)"/>
+  <ellipse cx="197.5" cy="213" rx="5.6" ry="7.6" fill="url(#gPiel)"/>
+  <ellipse cx="258.5" cy="213" rx="5.6" ry="7.6" fill="url(#gPiel)"/>
+  <!-- falda larga -->
+  <path d="M 210,174 C 197,224 181,296 172,352 C 190,365 256,367 276,354 C 264,296 250,222 242,174 Z" fill="url(#gVestido)"/>
+  <path d="M 219,182 C 211,250 199,318 194,356" stroke="#768C6D" stroke-width="1.2" opacity=".38" fill="none"/>
+  <path d="M 229,182 C 227,252 225,322 226,360" stroke="#768C6D" stroke-width="1.2" opacity=".32" fill="none"/>
+  <path d="M 237,180 C 245,250 255,320 262,354" stroke="#DCE6D4" stroke-width="1.4" opacity=".4" fill="none"/>
+  <!-- corsé -->
+  <path d="M 205,130 C 201,144 204,160 209,173 L 243,173 C 248,160 251,144 247,130 C 238,138 214,138 205,130 Z" fill="url(#gVestido)"/>
+  <path d="M 218,129 C 221,140 223,148 226,154 C 229,148 231,140 234,129 Z" fill="#EFD2B6"/>
+  <!-- cinturón -->
+  <path d="M 208,171 L 244,171 L 245,179 L 207,179 Z" fill="#D9C5A3"/>
+  <circle cx="226" cy="175" r="2.2" fill="#B99F78"/>
+  <!-- collar -->
+  <path d="M 219,118 C 222,127 233,127 236,118" stroke="#C7A36C" stroke-width=".9" fill="none"/>
+  <circle cx="227.5" cy="127" r="1.7" fill="#C7A36C"/>
+  <!-- cabeza -->
+  <ellipse cx="228" cy="84" rx="17" ry="21.5" fill="url(#gPiel)"/>
+  <path d="M 212,86 C 208,68 218,57 230,57 C 242,57 249,68 246,88 C 243,76 238,68 228,68 C 220,68 215,75 212,86 Z" fill="#4B372C"/>
+  <path d="M 213,88 C 214,98 218,104 223,107" stroke="#4B372C" stroke-width="2.4" stroke-linecap="round" opacity=".85" fill="none"/>
+  <circle cx="244.5" cy="95" r="1.6" fill="#C9A56F"/>
+  <!-- zapatilla asomando -->
+  <path d="M 248,362 C 254,362 262,364 266,368 L 248,368 Z" fill="#C9A078"/>
+</svg>

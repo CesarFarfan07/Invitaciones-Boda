@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alejandro &amp; Valeria · Nuestra Boda</title>
+  <meta name="description" content="Invitación digital de la boda de Alejandro y Valeria. ¡Te esperamos!">
+  <meta name="theme-color" content="#f7f1e8">
+  <meta property="og:title" content="Alejandro &amp; Valeria · Nuestra Boda">
+  <meta property="og:description" content="¡Nos casamos! Toca para abrir nuestra invitación.">
+  <meta property="og:type" content="website">
+  <!-- Al publicar en internet, agrega aquí la URL absoluta de una foto para que el enlace muestre vista previa:
+       <meta property="og:image" content="https://tu-dominio.com/assets/img/portada.jpg"> -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23f7f1e8' stroke='%23b8935a' stroke-width='4'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='Georgia,serif' font-size='46' fill='%239c7a46'%3EA%26V%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Fondo difuminado que se ve a los lados en pantallas de escritorio -->
+  <div class="escenario" aria-hidden="true"></div>
+
+  <!-- Pétalos que caen suavemente -->
+  <canvas id="petalos" aria-hidden="true"></canvas>
+
+  <!-- Aquí se dibuja toda la invitación -->
+  <main id="invitacion" class="invitacion" aria-label="Invitación de boda"></main>
+
+  <!-- Botón flotante de música -->
+  <button type="button" id="btn-musica" class="btn-musica" aria-label="Reproducir música" aria-pressed="false" hidden></button>
+
+  <!-- Ventanas modales (se generan desde js/app.js) -->
+  <div id="modal-raiz"></div>
+
+  <!-- Pantalla de bienvenida "Toca para abrir" -->
+  <div id="bienvenida" class="bienvenida" hidden></div>
+
+  <!-- Barra del modo edición (solo visible con index.html?editar=1) -->
+  <div id="barra-edicion" class="barra-edicion" role="toolbar" aria-label="Modo edición" hidden>
+    <span class="barra-etiqueta">Modo edición</span>
+    <button type="button" class="btn-mini btn-mini--oro" data-accion="guardar-edicion">Guardar</button>
+    <button type="button" class="btn-mini" data-accion="abrir-fecha-editor">Fecha y hora</button>
+    <button type="button" class="btn-mini" data-accion="salir-edicion">Ver invitación</button>
+    <button type="button" class="btn-mini" data-accion="descargar-config">Descargar config.js</button>
+    <button type="button" class="btn-mini" data-accion="restablecer-edicion">Restablecer</button>
+  </div>
+
+  <!-- Avisos breves -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Música de fondo -->
+  <audio id="audio-fondo" loop preload="auto"></audio>
+
+  <noscript>
+    <div style="position:relative;z-index:10;max-width:480px;margin:0 auto;padding:40px 24px;background:#fffdf9;color:#493c31;text-align:center;font-family:Georgia,serif;">
+      <h1 style="font-size:1.6rem;font-weight:500;">Alejandro &amp; Valeria</h1>
+      <p>Esta invitación digital necesita que actives JavaScript en tu navegador para verse correctamente.</p>
+    </div>
+  </noscript>
+
+  <script src="js/qrcode.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
